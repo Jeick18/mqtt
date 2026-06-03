@@ -1,0 +1,266 @@
+[2026-06-03 10:31:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500680.0864089, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500680.2630708, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:31:23] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:31:23] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Payload: {'sensor_id': 404, 'valor': mal_formado
+[2026-06-03 10:31:24] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500684.6406255, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:28] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500687.7203097, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:28] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:31:35] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500695.2976327, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:35] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500695.549184, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:36] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Payload: {'sensor_id': 404, 'valor': mal_formado
+[2026-06-03 10:31:46] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500706.2331333, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:47] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500707.026038, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:48] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_02/telemetria.
+Payload: {"sensor_id": 505, "timestamp": 1780500708.6836462, "valor": 150, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:51] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500711.3820927, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:31:53] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:31:53] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500713.102161, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:31:55] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:31:58] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500717.9203818, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:03] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500723.2120261, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:07] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500726.678421, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:32:09] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500729.054579, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:10] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500730.2689667, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:17] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_02/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500737.4515576, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500740.1882944, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500740.179507, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500740.4178112, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:23] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500742.634593, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:32:28] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500747.7468698, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:31] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:32:32] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500751.9518387, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:34] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:32:36] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500756.559646, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:38] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500758.2925045, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:38] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500758.487075, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:32:42] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500761.9698079, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:44] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500762.8870752, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:45] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500765.2178755, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:53] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500772.7812629, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:55] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500775.0851827, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:55] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500775.3940995, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:32:58] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:33:01] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_02/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500780.8976924, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:02] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500782.5923407, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:03] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500783.2550762, "unidad": "Celsius", "valor": "ERROR_ANALOGICO"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_ANALOGICO', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:33:06] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500786.186333, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:11] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500790.8510406, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:33:12] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:33:12] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500792.7022824, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:15] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500794.501955, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:17] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500797.4173326, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:19] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_02/telemetria.
+Payload: {"sensor_id": 405, "timestamp": 1780500799.4342673, "unidad": "Celsius", "valor": 150.0}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:20] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500800.1536603, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:26] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500806.2230418, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:33:28] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:33:28] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500808.403292, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:30] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500810.465753, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:35] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500815.6567783, "unidad": "Celsius", "valor": "ERROR_ANALOGICO"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_ANALOGICO', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:33:37] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500817.591312, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:40] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500819.7253256, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:33:42] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500821.9020844, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:33:42] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:33:49] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500828.112826, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:26] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:26] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500830.6390488, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_02/telemetria.
+Payload: {"sensor_id": 405, "timestamp": 1780500831.6614861, "unidad": "Celsius", "valor": 150.0}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500835.7047358, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500837.7550771, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:34:27] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500842.2066634, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500845.9152412, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500847.7182834, "unidad": "Celsius", "valor": "ERROR_ANALOGICO"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_ANALOGICO', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:34:27] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500853.874641, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500854.0551298, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 999, "timestamp": 1780500854.9977677, "valor": 145.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 145.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500864.2871203, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_02/telemetria.
+Payload: {"sensor_id": 405, "timestamp": 1780500864.672204, "unidad": "Celsius", "valor": 150.0}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:27] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500865.0621665, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:28] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:29] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500869.4412682, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:34:31] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500871.45637, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:36] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500876.5710769, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:39] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:41] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500880.9935162, "unidad": "Celsius", "valor": "ERROR_ANALOGICO"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_ANALOGICO', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:34:41] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500881.405216, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:45] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500885.4228988, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:34:48] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500887.6990435, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:49] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500888.605528, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:53] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_01/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:34:57] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/CAMARA_02/telemetria.
+Payload: {"sensor_id": 405, "timestamp": 1780500897.0899134, "unidad": "Celsius", "valor": 150.0}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:59] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camara_01/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500898.5532782, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:34:59] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/2/telemetria.
+Payload: {"sensor_id": 2, "timestamp": 1780500898.9219484, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
+[2026-06-03 10:35:01] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/1/telemetria.
+Payload: {"sensor_id": 1, "timestamp": 1780500901.2609255, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'float_parsing', 'loc': ('valor',), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'ERROR_SENSOR', 'url': 'https://errors.pydantic.dev/2.13/v/float_parsing'}]
+[2026-06-03 10:35:01] ERROR: JSON Inválido en tópico unmsm/callao/camara/camara_02/telemetria. Detalles: Expecting value: line 1 column 1 (char 0)
+Payload: PAYLOAD_INVALIDO_SISTEMA_CORRUPTO
+[2026-06-03 10:35:06] ERROR: Violación de integridad de datos en tópico unmsm/callao/camara/camra_02/telemetria.
+Payload: {"sensor_id": 404, "timestamp": 1780500905.6482728, "valor": 150.0, "unidad": "Celsius"}
+Errores Pydantic: [{'type': 'less_than_equal', 'loc': ('valor',), 'msg': 'Input should be less than or equal to 100', 'input': 150.0, 'ctx': {'le': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]
